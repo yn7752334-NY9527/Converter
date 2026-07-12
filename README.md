@@ -1,45 +1,85 @@
-# Converter
-文档转换大师 —— 免费离线 Windows 桌面工具。支持 Word/Excel/PPT/PDF/图片/视频 6 种格式互转，内置所有引擎，无需安装 Office，开箱即用。
-gh release edit v1.7.0 --repo yn7752334-NY9527/Converter --notes "
-## 下载安装 · Installation
+# 文档转换大师 · DocConverter Pro
 
-1. 点击下方 **文档转换大师 Setup 1.7.0.exe** 下载安装包
-2. 双击运行 → 选择安装路径 → 点击安装
-3. 完成后桌面出现快捷方式 → 双击打开即可使用
+> 免费、安全、离线、高效的文档格式转换桌面工具。  
+> Free, secure, offline document format converter. Built for Windows & macOS.
 
----
-
-## 功能列表 · Features
-
-| 功能 | 接受格式 | 输出格式 |
-|------|----------|----------|
-| Word → PDF | .docx .doc | .pdf |
-| PDF → Word | .pdf | .docx |
-| Excel → PDF | .xlsx .xls .csv | .pdf |
-| PPT → PDF | .pptx .ppt | .pdf |
-| 图片 → PDF | .jpg .png .webp .bmp | .pdf |
-| 视频 → 音频 | .mp4 .avi .mov .mkv | .mp3 |
+[![Version](https://img.shields.io/badge/version-1.7.1-blue)](../../releases)
+[![License](https://img.shields.io/badge/license-Freeware-green)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)](../../releases)
 
 ---
 
-## 使用说明 · How to Use
+## ✨ 功能
 
-1. 打开软件 → 点击功能卡片
-2. 拖拽文件到上传区 / 点击选择文件
-3. 点击「开始转换」
-4. 选择保存位置 → 完成
+| 功能 | 输入格式 | 输出 | 引擎 |
+|------|----------|------|------|
+| 🖼️ 图片 → PDF | jpg, png, webp, bmp | pdf | pdf-lib |
+| 🎬 视频 → 音频 | mp4, avi, mov, mkv, webm | mp3 | FFmpeg |
+| 📝 Word → PDF | docx, doc | pdf | LibreOffice |
+| 📊 Excel → PDF | xlsx, xls, csv | pdf | LibreOffice |
+| 📽️ PPT → PDF | pptx, ppt | pdf | LibreOffice |
+| 📄 PDF → Word | pdf | docx | LibreOffice |
+
+### 亮点
+
+- 🔒 **完全离线** — 文件本地处理，不上传任何服务器
+- 🌐 **中英双语** — 界面 + 菜单自动切换
+- 🎨 **深色模式** — 浅色 / 深色 / 跟随系统
+- 📦 **开箱即用** — 内置所有引擎，无需安装 Office 或 LibreOffice
+- 🔄 **自动更新** — 新版本自动检测、一键升级
 
 ---
 
-## 系统要求
+## 📥 下载
 
-- Windows 10 / 11（64 位）
+👉 [**Releases 页面**](../../releases) — 下载最新安装包
+
+| 平台 | 文件 |
+|------|------|
+| Windows 10/11 | `文档转换大师 Setup x.x.x.exe` |
+| macOS | `DocConverter Pro x.x.x.dmg` *(即将上线)* |
+
+---
+
+## 🖥️ 系统要求
+
+- Windows 10 / 11 (64 位)
+- macOS 14+ (Apple Silicon)
 - 2GB 可用磁盘空间
-- 无需安装 Office 或任何额外软件
+- 无需安装任何办公软件
 
 ---
 
-## 反馈
+## 🛠️ 技术栈
 
-软件内：帮助 → 反馈建议
-"
+Next.js · TypeScript · Tailwind CSS · shadcn/ui · Electron
+
+---
+
+## 📜 开源组件致谢
+
+| 组件 | 协议 | 版权方 |
+|------|------|--------|
+| LibreOffice | MPL 2.0 | © The Document Foundation |
+| FFmpeg | LGPL | © FFmpeg Project |
+| pdf-lib | MIT | © Andrew Dillon |
+| Next.js / React / Tailwind CSS / shadcn/ui / Lucide | MIT / ISC | 各版权方 |
+
+---
+
+## ⚠️ 免责声明
+
+本软件按"原样"提供，不作任何明示或暗示的保证。作者不对因使用本软件造成的文件损坏、数据丢失等承担任何责任。使用前请备份原始文件。禁止用于转换侵权、违法内容。
+
+---
+
+## 📧 反馈
+
+- 软件内：菜单栏「反馈」
+- GitHub：[提交 Issue](../../issues)
+
+---
+
+## 👤 作者
+
+Ronny © 2026
