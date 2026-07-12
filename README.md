@@ -1,9 +1,9 @@
 # Converter
 文档转换大师 —— 免费离线 Windows 桌面工具。支持 Word/Excel/PPT/PDF/图片/视频 6 种格式互转，内置所有引擎，无需安装 Office，开箱即用。
-gh release edit v1.4.0 --repo yn7752334-NY9527/Converter --notes "
+gh release edit v1.6.0 --repo yn7752334-NY9527/Converter --notes "
 ## 下载安装 · Installation
 
-1. 点击下方 **文档转换大师 Setup 1.4.0.exe** 下载安装包
+1. 点击下方 **文档转换大师 Setup 1.6.0.exe** 下载安装包
 2. 双击运行 → 选择安装路径 → 点击安装
 3. 完成后桌面出现快捷方式 → 双击打开即可使用
 
