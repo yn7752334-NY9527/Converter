@@ -44,7 +44,6 @@
 ## 🖥️ 系统要求
 
 - Windows 10 / 11 (64 位)
-- macOS 14+ (Apple Silicon)
 - 2GB 可用磁盘空间
 - 无需安装任何办公软件
 
