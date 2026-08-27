@@ -5,7 +5,7 @@
 
 [![Version](https://img.shields.io/badge/version-1.7.1-blue)](../../releases)
 [![License](https://img.shields.io/badge/license-Freeware-green)](LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-lightgrey)](../../releases)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20-lightgrey)](../../releases)
 
 ---
 
